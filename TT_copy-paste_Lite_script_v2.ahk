@@ -2,7 +2,7 @@
 #SingleInstance Force
 ; ================================================================================
 ; TT-copy-paste Lite Script v.2
-; by Aleksandrs M. Orrin (aka r.n. Aleksander Mamajevs)
+; by Alex Orren
 ; ================================================================================
 ; Basic settings for reliability
 SendMode Input
@@ -37,7 +37,7 @@ SetWorkingDir, %A_ScriptDir%
 ; Tab + D     → Enter (alternative)
 ;
 ; SCRIPT CONTROL:
-; ScrollLock              → Suspend/Resume script
+; End                     → Suspend/Resume script
 ; Ctrl+Alt+Shift+Win+F12  → Emergency exit
 ;
 ; ================================================================================
@@ -63,26 +63,26 @@ SetWorkingDir, %A_ScriptDir%
 ; ================================================================================
 ; • Quick Tab press works normally
 ; • Holding Tab activates command mode
-; • Alt+Tab temporarily unavailable (use ScrollLock to pause)
+; • Alt+Tab temporarily unavailable (use End to pause)
 ; • Works equally well with text and files
 ;
 ; ================================================================================
 ; SYSTEM REQUIREMENTS:
 ; ================================================================================
 ; • Windows 7/8/10/11
-; • AutoHotkey v1.1+ or v2.0+
+; • AutoHotkey v1.1
 ; • Script execution permissions
 ;
 ; ================================================================================
 ; LICENSE:
 ; ================================================================================
-; Free to use and modify
-; Preserve authorship when distributing
+; MIT License (see the LICENSE file)
+; Free to use and modify, keep the copyright notice
 ;
 ; ================================================================================
 ; CONTACT:
 ; ================================================================================
-; GitHub: https://github.com/alexanderM23/TT-copy-paste-Lite-script
+; GitHub: https://github.com/alexanderM23/TT-copy-paste-Lite-script-V.2
 ; 
 ; ================================================================================
 ; VERSION & DATE:

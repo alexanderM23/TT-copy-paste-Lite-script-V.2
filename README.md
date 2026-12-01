@@ -1,12 +1,24 @@
 # TT-copy-paste Lite v.2
 
-> A minimalist AutoHotkey script for Copy/Paste. Remaps `Tab` + `1/2/4` to `Ctrl+C/V/A`. Designed for zero learning curve and one-handed operation.
+### A minimalist AutoHotkey script for Copy/Paste
+
+Remaps `Tab` + `1/2/4` to `Ctrl+C/V/A`. Designed for zero learning curve and one-handed operation.
+
+## This project is no longer developed
+
+This is an early prototype, and no further improvements will be made here. Development continues in **[TTBuddyAI](https://github.com/alexanderM23/TTBuddyAI)**: a ready Windows installer, a portable `.exe`, and scripts for AutoHotkey v1.1 and v2.0.
+
+The script here stays as it is. It is written for AutoHotkey v1.1.
+
+TTBuddyAI is not an exact copy: it has more keys, including `Tab` + `3` (Cut), which Lite leaves out on purpose. There `Tab` + `S` / `D` send `Shift` + `Enter` (plain `Enter` is on `Tab` + `G` / `H`), and the pause key is `ScrollLock`.
+
+---
 
 ## 👀 A concept picture (not part of the script)
 
 <p align="center"><img src="docs/tab-lock.gif" alt="Concept animation: a Tab key held down, the top row turns into Copy, Paste, Cut, Select All" width="720"></p>
 
-<p align="center"><sub>A concept animation. It is not a recording of the script.</sub></p>
+<p align="center"><em>A concept animation. It is not a recording of the script.</em></p>
 
 The script itself is simple: you hold `Tab` with your own finger and tap a number. `Tab` + `1` is Copy. You don't need a clamp, extra buttons or any hardware, just the `.ahk` file.
 
@@ -51,20 +63,20 @@ Hold `Tab` to activate. Release to use normal Tab.
 
 ## 🛠 Installation
 
-1. Install [AutoHotkey](https://www.autohotkey.com/).
-2. Download `TT-Lite-v2.ahk` from this repo.
+1. Install [AutoHotkey](https://www.autohotkey.com/) **v1.1**.
+2. Download `TT_copy-paste_Lite_script_v2.ahk` from this repo.
 3. Run the script.
 
 ### Controls & Safety
-*   **ScrollLock**: Toggle Script ON/OFF (Suspend). Use this if you need `Alt+Tab` or standard `Tab` behavior for gaming.
+*   **End**: Toggle Script ON/OFF (Suspend). Use this if you need `Alt+Tab` or standard `Tab` behavior for gaming.
 *   **Emergency Exit**: `Ctrl+Alt+Shift+Win+F12` (Terminates script instantly).
 
 ## ⚠️ Limitations
-*   **Alt+Tab:** Standard Alt+Tab behavior is interrupted while the script is active (since `Tab` is now a modifier). Use `ScrollLock` to switch windows.
+*   **Alt+Tab:** Standard Alt+Tab behavior is interrupted while the script is active (since `Tab` is now a modifier). Use `End` to switch windows.
 *   **Input Lag:** Tiny delay on the `Tab` key (AHK waits to see if you press a number).
 
 ## License
-MIT. Simple code for simple problems.
+Released under the [MIT License](LICENSE). Simple code for simple problems.
 
 ---
-*Created by Aleksandrs M. Orrin. Minimalist productivity.*
+*Created by Alex Orren. Minimalist productivity.*
